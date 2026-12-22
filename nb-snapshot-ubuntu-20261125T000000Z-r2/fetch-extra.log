@@ -1,0 +1,20 @@
+9 extra debs wanted
+index g++-13 13.3.0-6ubuntu2~24.04.1 16048 0f3ef964b8a91a9cd7bebfd126839a21941c55547cadcf4aa00204bc8cc43985 pool/main/g/gcc-13/g++-13_13.3.0-6ubuntu2~24.04.1_amd64.deb in noble-security/main,noble-updates/main
+index g++-13-x86-64-linux-gnu 13.3.0-6ubuntu2~24.04.1 12161938 0bd6af6164252d4ea9170d201ee4c10a3120fe0fc04985a00be3bc9076353844 pool/main/g/gcc-13/g++-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.1_amd64.deb in noble-security/main,noble-updates/main
+index libblkid-dev 2.39.3-9ubuntu6.6 204610 49ef9eb8716c4d7ec8921b87328052e75efecf89ab5975b5e43360e8cb7aa27c pool/main/u/util-linux/libblkid-dev_2.39.3-9ubuntu6.6_amd64.deb in noble-security/main,noble-updates/main
+index libgfortran5 14.2.0-4ubuntu2~24.04.1 916316 2b05896c477275ad3473bb63a5ac5a5b8a7e4a6ad6ed7cb23c442ccd1abc28f5 pool/main/g/gcc-14/libgfortran5_14.2.0-4ubuntu2~24.04.1_amd64.deb in noble-security/main,noble-updates/main
+index libmount-dev 2.39.3-9ubuntu6.6 14894 87b7ed1fedfa79aedfb3772c539db2047857c4b0a3cf663161a657a752a3ca2e pool/main/u/util-linux/libmount-dev_2.39.3-9ubuntu6.6_amd64.deb in noble-security/main,noble-updates/main
+index libobjc-13-dev 13.3.0-6ubuntu2~24.04.1 193650 6757dc7e223f69c6c41f9aba133f0b54fe4babc8f38a9e1a51d9b03a9a28e8a6 pool/universe/g/gcc-13/libobjc-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb in noble-security/universe,noble-updates/universe
+index libobjc4 14.2.0-4ubuntu2~24.04.1 47052 0c24f15d962c751bcca42450c418c33337b65f5f56c1bf46f69d9bf8d3a31cbe pool/universe/g/gcc-14/libobjc4_14.2.0-4ubuntu2~24.04.1_amd64.deb in noble-security/universe,noble-updates/universe
+index libstdc++-13-dev 13.3.0-6ubuntu2~24.04.1 2419834 ee5633e863e19c3381ed97842ce35ed32ede96a3d1ae4e94c051d3036fe21347 pool/main/g/gcc-13/libstdc++-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb in noble-security/main,noble-updates/main
+index uuid-dev 2.39.3-9ubuntu6.6 33546 266115cc3bcecef70b9f75c0cf8ca4daccd40958bf7872f8ccebec50502d2a13 pool/main/u/util-linux/uuid-dev_2.39.3-9ubuntu6.6_amd64.deb in noble-security/main,noble-updates/main
+ok pool/main/g/gcc-13/g++-13_13.3.0-6ubuntu2~24.04.1_amd64.deb 16048 0f3ef964b8a91a9cd7bebfd126839a21941c55547cadcf4aa00204bc8cc43985
+ok pool/main/g/gcc-13/g++-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.1_amd64.deb 12161938 0bd6af6164252d4ea9170d201ee4c10a3120fe0fc04985a00be3bc9076353844
+ok pool/main/u/util-linux/libblkid-dev_2.39.3-9ubuntu6.6_amd64.deb 204610 49ef9eb8716c4d7ec8921b87328052e75efecf89ab5975b5e43360e8cb7aa27c
+ok pool/main/g/gcc-14/libgfortran5_14.2.0-4ubuntu2~24.04.1_amd64.deb 916316 2b05896c477275ad3473bb63a5ac5a5b8a7e4a6ad6ed7cb23c442ccd1abc28f5
+ok pool/main/u/util-linux/libmount-dev_2.39.3-9ubuntu6.6_amd64.deb 14894 87b7ed1fedfa79aedfb3772c539db2047857c4b0a3cf663161a657a752a3ca2e
+ok pool/universe/g/gcc-13/libobjc-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb 193650 6757dc7e223f69c6c41f9aba133f0b54fe4babc8f38a9e1a51d9b03a9a28e8a6
+ok pool/universe/g/gcc-14/libobjc4_14.2.0-4ubuntu2~24.04.1_amd64.deb 47052 0c24f15d962c751bcca42450c418c33337b65f5f56c1bf46f69d9bf8d3a31cbe
+ok pool/main/g/gcc-13/libstdc++-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb 2419834 ee5633e863e19c3381ed97842ce35ed32ede96a3d1ae4e94c051d3036fe21347
+ok pool/main/u/util-linux/uuid-dev_2.39.3-9ubuntu6.6_amd64.deb 33546 266115cc3bcecef70b9f75c0cf8ca4daccd40958bf7872f8ccebec50502d2a13
+DONE 9 debs, 16007888 bytes

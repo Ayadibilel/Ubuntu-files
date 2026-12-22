@@ -1,0 +1,8 @@
+# Verified copy of the Ubuntu snapshot packages, r2 (r1 plus 9 packages)
+
+- **What:** copy r1 (`../nb-snapshot-ubuntu-20261125T000000Z-r1/`, unchanged) plus 9 `.deb` files from `https://snapshot.ubuntu.com/ubuntu/20261125T000000Z`, listed in `extra9.txt` (package, version, size, index sha256, pool path). They are the packages that must come down with the pinned toolchain when the base image is newer than the reviewed one (setup r9). 98 `.deb` files in all.
+- **Unchanged from r1:** the three signed `InRelease` files, the six `Packages.xz` indices, the 89 `.deb` files, and r1's 98 lines of `SHA256SUMS`, byte for byte and in the same order. r2's `SHA256SUMS` is r1's followed by the 9 new lines (sorted by path).
+- **Verification (A2, 2026-12-22):** each `Packages.xz` sha256 equals its entry in the copy's `InRelease`; the three `InRelease` signatures verify (`gpgv.log`, Ubuntu's archive key); each of the 9 `.deb`s is in the copy's own signed index with exactly the listed path, size and sha256, and the downloaded file has that size and sha256 (`fetch_extra.py`, `fetch-extra.log`). The whole tree verifies against `SHA256SUMS`.
+- **Files:** the tar (deterministic: GNU format, sorted names, owner and group 0, mtime 2026-11-25 00:00 UTC; the same recipe rebuilds r1's tar byte for byte) split into `*.tar.part-00..03` (`PARTS.sha256`); `*.tar.sha256` (the joined tar and the file list); `*.SHA256SUMS`.
+- **Rebuild:** `cat nb-snapshot-ubuntu-20261125T000000Z-r2.tar.part-* > copy.tar`, check it against `*.tar.sha256` (first line), `tar -xf copy.tar`, then `sha256sum -c SHA256SUMS`.
+- **Status:** used only by setup r9, which B checks before any environment. No equivalence, readiness or count claim.
